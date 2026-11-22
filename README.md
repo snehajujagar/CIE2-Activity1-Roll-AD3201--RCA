@@ -192,7 +192,7 @@ This activity follows the GitHub submission instructions provided by the faculty
 
 **Submission GitHub ID:**
 
-[Complexiota - Faculty GitHub Profile]( )
+(https://github.com/complexiota)
 
 ## 13. Repository Information
 
