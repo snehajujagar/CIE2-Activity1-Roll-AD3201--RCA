@@ -24,6 +24,8 @@ The main objective is to analyze the dataset, understand the relationship betwee
 
 ## 3. Dataset Description
 
+Dataset link : https://www.kaggle.com/datasets/mirichoi0218/insurance
+
 The project uses the Medical Insurance dataset stored in `insurance.csv`.
 
 The dataset contains the following features:
